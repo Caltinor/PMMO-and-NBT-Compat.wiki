@@ -83,3 +83,20 @@ The predicate key has one required key `"operator"` and one conditional key `"co
 There may be cases where a compound is the sub_reference type of a list.  when this occurs, there are no keys.  
 
 * use `""` as the `"key"` in list sub_references of type `compound`
+
+# Break Exception
+the json `req_break_nbt` has one difference from the other jsons.  Under the registryKey node but before the `summative` and `values` keys are two required keys `item` and `tile`.  See below for basic structure
+```json
+{
+   "examplemod:exampleblock": {
+      "item": {
+         "summative": false,
+         "values": []
+      },
+      "tile": {
+         "summative": false,
+         "values": []
+      }
+   }
+}
+```
