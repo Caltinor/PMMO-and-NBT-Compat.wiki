@@ -19,6 +19,17 @@ Under each item node are required one key with two optional keys:
 
 `"constants": {}` **NOT IMPLEMENTED YET** *(optional)* aliases for frequently used values for this specific entry
 
+an oversimplified item entry would look like this:
+```json
+{
+  "mymod:myitem": {
+    "logic": [],
+    "paths":{},
+    "constants":{}
+  }
+}
+```
+
 ## Logic, Paths, and Constants
 
 ### Logic Blocks
