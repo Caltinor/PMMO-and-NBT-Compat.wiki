@@ -1,6 +1,11 @@
 Welcome to the PMMO-and-NBT-Compat wiki!
 
+## Version 1.2.*
+__Table of Contents__
+* [Config Structure Overview](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki/Config-Structure-Overview)
 
+
+## Version 1.1.*
 __Table of Contents__
 * [Overview of how the mod and json structures work](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki/How-the-JSONs-Work)
 * [Overview of what each json element means/does](https://github.com/Caltinor/PMMO-and-NBT-Compat/wiki/JSON-Structure)
