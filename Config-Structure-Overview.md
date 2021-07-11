@@ -131,3 +131,9 @@ Aliases give you a way to make a shorthand version of a path for use in your con
 }
 ```
 I could then use that alias in my cases section by putting a `#` in front of the alias in my case's paths section `"paths":["#myalias"]"`
+
+*Note: local path aliases are not yet implemented
+
+### Constants
+
+Like aliases except for values used in the comparators section, and also not implemented yet.  for the time being, you can actually omit the entry entirely since nothing is going to try and read it.
