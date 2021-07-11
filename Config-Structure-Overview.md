@@ -125,7 +125,7 @@ Aliases give you a way to make a shorthand version of a path for use in your con
   "global": {
     "paths": {
       "myalias":"someData{}.withALongPath{}.thatWouldBe[].veryBulky{}.toWriteOrPaste{}.repeatedly"
-    }
+    },
     "constants":{}
   }
 }
