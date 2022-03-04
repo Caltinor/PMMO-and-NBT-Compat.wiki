@@ -28,7 +28,7 @@ If nothing is provided (eg `[]`) in the brackets, then the pather will iterate t
 
 If we provide the index `[#]` in the path, then the path reader will look at that specific location.  Warning though, if that index does not exist, it will crash the reader.  Keep this in mind when using items with lists that are not static in shape, such as the enchantment list in weapons and tools.
 
-Speaking of enchantments, the last options is how you can get the level as the value from a specific enchantment.  for example `"Enchantments{{id:\"minecraft:smite\"}].level"` tells the reader to look through the list of enchantments for one with a key of "id" whose value is "minecraft:smite" then return the value of "level".  If the reader cannot find an enchantment named smite, then it will return nothing and there will be no path for the criteria to compare to.  *Note: the backslashes in the path are for the JSON to escape them.  The JSON syntax will be broken if this isn't done.*
+Speaking of enchantments, the last options is how you can get the level as the value from a specific enchantment.  for example `"Enchantments[{id:\"minecraft:smite\"}].level"` tells the reader to look through the list of enchantments for one with a key of "id" whose value is "minecraft:smite" then return the value of "level".  If the reader cannot find an enchantment named smite, then it will return nothing and there will be no path for the criteria to compare to.  *Note: the backslashes in the path are for the JSON to escape them.  The JSON syntax will be broken if this isn't done.*
 
 ## Compounds
 
